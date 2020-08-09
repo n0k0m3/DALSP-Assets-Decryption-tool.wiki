@@ -2,7 +2,7 @@
 Decrypt assets for the game (WIP)
 ## Requirements
 - [Python 3+](https://www.python.org/downloads/)
-- [TexturePacker](https://www.codeandweb.com/texturepacker/download) (unpack PVR files) added to PATH.
+- [TexturePacker](https://www.codeandweb.com/texturepacker/download) (unpack PVR files) added to PATH
 ## Notes
 - This tool can only decrypt textassets (lua,json,etc.), audio/video assets (mp3,mp4)
 - Some PNGs can be decrypted to PVR (will need to unpack with `TexturePacker`)  
