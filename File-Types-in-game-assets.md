@@ -27,6 +27,6 @@ None
 
 ## Notes:
 
-- `png`,`jpg` after decryption needs `PVR unpack`
+- `png`,`jpg` after decryption need `PVR unpack`
 - Some `mp4` encrypted multiple times -> loop decryption
 - `tmp` - bugged assets, maybe any encryption method above (the example is in `<patch_obb>\sound\10103\gwvFE8F.tmp` -> `mp3` file)
