@@ -12,6 +12,9 @@
 | `skel`           | Spine version 2.1.27, `skel.bytes` type, convert using [SpineConverter](https://github.com/brachna/SpineConverter2.1.27) to json                                                 |
 | `path`           | Used with lua module `TFFramework.algorithm.PathFinder` for `MapParser`                                                                                                          |
 | Some `json`      | Package info or SDK info                                                                                                                                                         |
+| `luaprj`         | XML index all lua modules                                                                                                                                                        |
+| `txt`            | `UINameFormat.txt`                                                                                                                                                               |
+| `fsh`,`vsh`      | `OpenGL` fragment shaders and vertex shaders                                                                                                                                     |
 
 ## Encrypted
 
