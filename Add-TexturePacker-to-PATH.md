@@ -4,9 +4,9 @@ If you installed TexturePacker to different location you have to change the path
 ```
 setx path "C:\Program Files\CodeAndWeb\TexturePacker\bin"
 ```
-## For Linux
+## For Linux (Ubuntu)
 ```
-Will be updated soon
+Automatically set after installing deb file
 ```
 
 ## For MacOS
