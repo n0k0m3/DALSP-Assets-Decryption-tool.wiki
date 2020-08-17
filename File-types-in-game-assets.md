@@ -20,7 +20,7 @@
 
 | Header                   | Decryption Method                    | File Types                           | Status |
 | ------------------------ | ------------------------------------ | ------------------------------------ | ------ |
-| `F8` `8B` `2B`           | (LZ4) `decryptLZ4` then `decryptZIP` | Some `png` (`RIFF WEBP` based)       | No     |
+| `F8` `8B` `2B`           | (LZ4) `decryptLZ4` then `decryptZIP` | Some `png` (`RIFF WEBP` based)       | Yes    |
 | `F8` `8B` `2D` (or `3D`) | (GZIP_DEFLATE) `decryptZIP`          | `png`, `jpg`, `lua`, `json`, `atlas` | Yes    |
 | `FB` `1B` `9D`           | `AudioDecoderMp3::decodeToPcm`       | `mp3`, `mp4`                         | Yes    |
 
